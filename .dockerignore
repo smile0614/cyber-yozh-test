@@ -1,0 +1,19 @@
+# Всё, что не нужно для сборки: уменьшает контекст и не ломает кеш слоёв.
+node_modules
+.next
+out
+coverage
+.git
+.gitignore
+.dockerignore
+Dockerfile
+compose.yaml
+README.md
+AGENTS.md
+CLAUDE.md
+*.log
+.env*
+.vscode
+.idea
+*.tsbuildinfo
+next-env.d.ts
